@@ -8,7 +8,7 @@ Currently we support:
 
  - [ESLint](https://github.com/eslint/eslint)
  - [Stylelint](https://github.com/stylelint/stylelint)
- - [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer)
+ - [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer)
  - [PHPstan](https://github.com/phpstan/phpstan)
 
 More plugins will be added over time, contributions are welcomed.
